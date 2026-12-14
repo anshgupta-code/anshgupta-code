@@ -25,4 +25,4 @@ I build SaaS products with React, Next.js, TypeScript, and NestJS. Over the past
 
 ## GitHub activity
 
-[View my contribution graph and recent activity](https://github.com/anshgupta-code#contributions).
+[View my contribution graph and recent activity](https://github.com/anshgupta-code#js-contribution-activity-description).
