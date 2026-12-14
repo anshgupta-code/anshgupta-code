@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Impact metrics">
+  <defs>
+    <linearGradient id="num" x2="0%" y2="100%"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="acc" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;text-anchor:middle}
+    .box{fill:#0b1120;stroke:#1e293b;stroke-width:1.5;animation:edge 4s ease-in-out infinite}
+    @keyframes edge{50%{stroke:#1e40af}}
+    .n{font-size:46px;font-weight:800;fill:url(#num)} .l{font-size:14px;fill:#94a3b8}
+    .bar{transform-box:fill-box;transform-origin:center;animation:grow 1s ease-out both}
+    @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .card{animation:up .8s ease-out both} @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g class="card" style="animation-delay:0.1s">
+    <rect class="box" x="16" y="10" width="216" height="190" rx="18" style="animation-delay:0.1s"/>
+    <rect class="bar" x="104" y="34" width="40" height="4" rx="2" fill="url(#acc)" style="animation-delay:0.1s"/>
+    <text class="n" x="124" y="110">4+</text>
+    <text class="l" x="124" y="148">Years shipping</text>
+    <text class="l" x="124" y="170">production SaaS</text>
+  </g>
+  <g class="card" style="animation-delay:0.3s">
+    <rect class="box" x="254" y="10" width="216" height="190" rx="18" style="animation-delay:0.3s"/>
+    <rect class="bar" x="342" y="34" width="40" height="4" rx="2" fill="url(#acc)" style="animation-delay:0.3s"/>
+    <text class="n" x="362" y="110">100+</text>
+    <text class="l" x="362" y="148">Businesses on the</text>
+    <text class="l" x="362" y="170">platform I architected</text>
+  </g>
+  <g class="card" style="animation-delay:0.5s">
+    <rect class="box" x="492" y="10" width="216" height="190" rx="18" style="animation-delay:0.5s"/>
+    <rect class="bar" x="580" y="34" width="40" height="4" rx="2" fill="url(#acc)" style="animation-delay:0.5s"/>
+    <text class="n" x="600" y="110">250+</text>
+    <text class="l" x="600" y="148">Enterprise customers</text>
+    <text class="l" x="600" y="170">on ZORI procurement</text>
+  </g>
+  <g class="card" style="animation-delay:0.7s">
+    <rect class="box" x="730" y="10" width="216" height="190" rx="18" style="animation-delay:0.7s"/>
+    <rect class="bar" x="818" y="34" width="40" height="4" rx="2" fill="url(#acc)" style="animation-delay:0.7s"/>
+    <text class="n" x="838" y="110">5s → 2s</text>
+    <text class="l" x="838" y="148">Dashboard load time</text>
+    <text class="l" x="838" y="170">after bundle work</text>
+  </g>
+  <g class="card" style="animation-delay:0.9s">
+    <rect class="box" x="968" y="10" width="216" height="190" rx="18" style="animation-delay:0.9s"/>
+    <rect class="bar" x="1056" y="34" width="40" height="4" rx="2" fill="url(#acc)" style="animation-delay:0.9s"/>
+    <text class="n" x="1076" y="110">50%+</text>
+    <text class="l" x="1076" y="148">Faster feature builds</text>
+    <text class="l" x="1076" y="170">via Storybook library</text>
+  </g>
+</svg>
