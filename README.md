@@ -1,16 +1,9 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ansh Gupta — Full Stack Developer" />
+<p>
+  <img src="./assets/hero.svg" width="100%" alt="Ansh Gupta — Full-stack developer and founding engineer at Duochat" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Architecting+multi-tenant+SaaS+from+an+empty+repo;Design+systems+that+every+module+ships+with;Bringing+RAG+and+AI+agents+into+production;Fast%2C+accessible%2C+well-tested+frontends" alt="Typing intro" />
-</p>
-
-<p align="center">
-  <a href="https://anshgupta.in"><img src="https://img.shields.io/badge/Portfolio-anshgupta.in-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0B1120&color=1E3A8A" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/anshgupta-dev/"><img src="https://img.shields.io/badge/LinkedIn-anshgupta--dev-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0B1120&color=1E3A8A" alt="LinkedIn" /></a>
-  <a href="mailto:anshgupta.works@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0B1120&color=1E3A8A" alt="Email" /></a>
-  <a href="https://github.com/anshguptaworks"><img src="https://img.shields.io/badge/GitHub-More_work-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0B1120&color=1E3A8A" alt="More on GitHub" /></a>
+  <a href="https://anshgupta.in">Portfolio</a> · <a href="https://www.linkedin.com/in/anshgupta-dev/">LinkedIn</a> · <a href="mailto:anshgupta.works@gmail.com">Email</a> · <a href="https://github.com/anshguptaworks">More on GitHub</a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -75,7 +68,7 @@ const ansh = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 Duochat <sup><code>NOW</code></sup></h3>
+      <h3><img src="./assets/duochat-mark.svg" width="26" height="26" alt="" /> Duochat <sup><code>NOW</code></sup></h3>
       <sub><b>FOUNDING FULL STACK ENGINEER · JAN 2025 – PRESENT</b></sub>
       <p>Multi-tenant omnichannel messaging SaaS serving <b>100+ business customers</b>, built from an empty repository.</p>
       <ul>
@@ -90,7 +83,7 @@ const ansh = {
       <a href="https://duochat.in"><img src="https://img.shields.io/badge/Visit_Duochat-%E2%86%92-38BDF8?style=flat-square&labelColor=0B1120" alt="Visit Duochat" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎬 Clumey</h3>
+      <h3><img src="./assets/clumey-mark.svg" width="26" height="26" alt="" /> Clumey</h3>
       <sub><b>FULL STACK · AI PRODUCT</b></sub>
       <p>A <b>Chrome extension and web app</b> that turns one screen recording into a narrated, interactive product walkthrough.</p>
       <ul>
