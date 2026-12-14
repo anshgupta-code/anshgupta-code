@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Career timeline">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" role="img" aria-label="Career timeline">
 
   <style>
     .year{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;fill:#9cc6c4} .now{fill:#a9c9ad}
@@ -6,7 +6,7 @@
     .d{font-size:14px;fill:#c7cdd2} .card{fill:#181c22;stroke:#38424b;stroke-width:1.5} .hl{stroke:#9cc6c4}
   </style>
   <path d="M100 80H1100" stroke="#38424b" stroke-width="3"/>
-  <g class="step" style="animation-delay:.1s">
+  <g>
     <text class="year" x="150" y="50">2022 – 2023</text>
     <circle cx="150" cy="80" r="9" fill="#9cc6c4"/>
     <path d="M150 92V118" stroke="#56626c" stroke-dasharray="3 4"/>
@@ -17,7 +17,7 @@
     <text class="d" x="150" y="242">For clients across UK &amp; Europe</text>
     <text class="d" x="150" y="266">Better Core Web Vitals &amp; SEO</text>
   </g>
-  <g class="step" style="animation-delay:.35s">
+  <g>
     <text class="year" x="450" y="50">2024</text>
     <circle cx="450" cy="80" r="9" fill="#9cc6c4"/>
     <path d="M450 92V118" stroke="#56626c" stroke-dasharray="3 4"/>
@@ -28,7 +28,7 @@
     <text class="d" x="450" y="242">Storybook library, 50%+ faster</text>
     <text class="d" x="450" y="266">Jest + Playwright E2E coverage</text>
   </g>
-  <g class="step" style="animation-delay:.6s">
+  <g>
     <text class="year now" x="750" y="50">2025 — NOW</text>
     <circle cx="750" cy="80" r="10" fill="#9cc6c4"/>
     <path d="M750 92V118" stroke="#56626c" stroke-dasharray="3 4"/>
@@ -39,7 +39,7 @@
     <text class="d" x="750" y="242">6 core modules + design system</text>
     <text class="d" x="750" y="266">Turborepo · NestJS · RAG agent</text>
   </g>
-  <g class="step" style="animation-delay:.85s">
+  <g>
     <text class="year" x="1050" y="50">ONGOING</text>
     <circle cx="1050" cy="80" r="9" fill="#9cc6c4"/>
     <path d="M1050 92V118" stroke="#56626c" stroke-dasharray="3 4"/>
