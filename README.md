@@ -89,7 +89,7 @@ const ansh = {
       </ul>
       <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,mongodb,ts" height="30" alt="Stack" />
       <br/><br/>
-      <a href="https://www.clumey.com"><img src="https://img.shields.io/badge/Visit_Clumey-%E2%86%92-38BDF8?style=flat-square&labelColor=0B1120" alt="Visit Clumey" /></a>
+      <a href="https://clumey.vercel.app/"><img src="https://img.shields.io/badge/Visit_Clumey-%E2%86%92-38BDF8?style=flat-square&labelColor=0B1120" alt="Visit Clumey" /></a>
       <a href="https://chromewebstore.google.com/detail/clumey/fmokhdjcabcpgcpkfhjeacbkpkclngkg"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0B1120" alt="Chrome Web Store" /></a>
     </td>
   </tr>
