@@ -4,7 +4,17 @@
   <rect x="1" y="1" width="1198" height="318" rx="22" fill="#181c22" stroke="#38424b" stroke-width="2"/>
   <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
     <text x="72" y="68" fill="#9cc6c4" font-size="25" font-weight="650">Full-stack developer</text>
-    <text x="68" y="161" fill="#f5f1ea" font-size="96" font-weight="750" letter-spacing="-4">Ansh Gupta</text>
+    <g fill="#f5f1ea" aria-hidden="true">
+      <path d="M84 91h35v11h-35zM72 103h23v11h-23zM108 103h23v11h-23zM72 115h23v11h-23zM108 115h23v11h-23zM72 127h59v11h-59zM72 139h23v11h-23zM108 139h23v11h-23zM72 151h23v11h-23zM108 151h23v11h-23zM72 163h23v11h-23zM108 163h23v11h-23z"/>
+      <path d="M144 91h23v11h-23zM192 91h11v11h-11zM144 103h35v11h-35zM192 103h11v11h-11zM144 115h35v11h-35zM192 115h11v11h-11zM144 127h59v11h-59zM144 139h23v11h-23zM180 139h23v11h-23zM144 151h23v11h-23zM180 151h23v11h-23zM144 163h23v11h-23zM192 163h11v11h-11z"/>
+      <path d="M228 91h47v11h-47zM216 103h23v11h-23zM216 115h23v11h-23zM228 127h35v11h-35zM252 139h23v11h-23zM252 151h23v11h-23zM216 163h47v11h-47z"/>
+      <path d="M288 91h23v11h-23zM324 91h23v11h-23zM288 103h23v11h-23zM324 103h23v11h-23zM288 115h23v11h-23zM324 115h23v11h-23zM288 127h59v11h-59zM288 139h23v11h-23zM324 139h23v11h-23zM288 151h23v11h-23zM324 151h23v11h-23zM288 163h23v11h-23zM324 163h23v11h-23z"/>
+      <path d="M412 91h47v11h-47zM400 103h23v11h-23zM400 115h23v11h-23zM400 127h23v11h-23zM436 127h23v11h-23zM400 139h23v11h-23zM436 139h23v11h-23zM400 151h23v11h-23zM436 151h23v11h-23zM412 163h47v11h-47z"/>
+      <path d="M472 91h23v11h-23zM508 91h23v11h-23zM472 103h23v11h-23zM508 103h23v11h-23zM472 115h23v11h-23zM508 115h23v11h-23zM472 127h23v11h-23zM508 127h23v11h-23zM472 139h23v11h-23zM508 139h23v11h-23zM472 151h23v11h-23zM508 151h23v11h-23zM484 163h35v11h-35z"/>
+      <path d="M544 91h47v11h-47zM544 103h23v11h-23zM580 103h23v11h-23zM544 115h23v11h-23zM580 115h23v11h-23zM544 127h47v11h-47zM544 139h23v11h-23zM544 151h23v11h-23zM544 163h23v11h-23z"/>
+      <path d="M616 91h59v11h-59zM640 103h11v11h-11zM640 115h11v11h-11zM640 127h11v11h-11zM640 139h11v11h-11zM640 151h11v11h-11zM640 163h11v11h-11z"/>
+      <path d="M700 91h35v11h-35zM688 103h23v11h-23zM724 103h23v11h-23zM688 115h23v11h-23zM724 115h23v11h-23zM688 127h59v11h-59zM688 139h23v11h-23zM724 139h23v11h-23zM688 151h23v11h-23zM724 151h23v11h-23zM688 163h23v11h-23zM724 163h23v11h-23z"/>
+    </g>
     <text x="72" y="213" fill="#c7cdd2" font-size="31">Founding engineer at Duochat · 4+ years of experience</text>
     <path d="M72 248H1128" stroke="#3c454f" stroke-width="2"/>
     <text x="72" y="286" fill="#c7cdd2" font-size="22">React · Next.js · TypeScript · NestJS</text>
