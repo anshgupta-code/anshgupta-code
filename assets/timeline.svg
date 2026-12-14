@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Career timeline">
+  <defs><linearGradient id="line" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient></defs>
+  <style>
+    text{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;text-anchor:middle} .flow{stroke-dasharray:8 10;animation:flow 1.2s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-18}}
+    .year{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;fill:#38bdf8} .now{fill:#22c55e}
+    .co{font-size:21px;font-weight:700;fill:#f8fafc} .role{font-size:13px;font-weight:600;fill:#38bdf8;letter-spacing:.5px}
+    .d{font-size:14px;fill:#cbd5e1} .card{fill:#0b1120;stroke:#1e293b;stroke-width:1.5} .hl{stroke:#38bdf8}
+    .ring{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+    @keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+    .step{animation:up .8s ease-out both} @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <path d="M100 80H1100" stroke="#1e293b" stroke-width="3"/>
+  <path class="flow" d="M100 80H1100" stroke="url(#line)" stroke-width="3" fill="none"/>
+  <g class="step" style="animation-delay:.1s">
+    <text class="year" x="150" y="50">2022 – 2023</text>
+    <circle class="ring" cx="150" cy="80" r="9" stroke="#38bdf8"/>
+    <circle cx="150" cy="80" r="9" fill="#38bdf8"/>
+    <path d="M150 92V118" stroke="#334155" stroke-dasharray="3 4"/>
+    <rect class="card" x="15" y="118" width="270" height="200" rx="16"/>
+    <text class="co" x="150" y="158">FocusReactive</text>
+    <text class="role" x="150" y="182">ASSOCIATE SOFTWARE ENGINEER</text>
+    <text class="d" x="150" y="218">Headless CMS &amp; Shopify builds</text>
+    <text class="d" x="150" y="242">For clients across UK &amp; Europe</text>
+    <text class="d" x="150" y="266">Better Core Web Vitals &amp; SEO</text>
+  </g>
+  <g class="step" style="animation-delay:.35s">
+    <text class="year" x="450" y="50">2024</text>
+    <circle class="ring" cx="450" cy="80" r="9" stroke="#60a5fa"/>
+    <circle cx="450" cy="80" r="9" fill="#60a5fa"/>
+    <path d="M450 92V118" stroke="#334155" stroke-dasharray="3 4"/>
+    <rect class="card" x="315" y="118" width="270" height="200" rx="16"/>
+    <text class="co" x="450" y="158">ZORI</text>
+    <text class="role" x="450" y="182">FRONTEND DEVELOPER</text>
+    <text class="d" x="450" y="218">SaaS for 250+ enterprises</text>
+    <text class="d" x="450" y="242">Storybook library, 50%+ faster</text>
+    <text class="d" x="450" y="266">Jest + Playwright E2E coverage</text>
+  </g>
+  <g class="step" style="animation-delay:.6s">
+    <text class="year now" x="750" y="50">2025 — NOW</text>
+    <circle class="ring" cx="750" cy="80" r="10" stroke="#38bdf8"/>
+    <circle cx="750" cy="80" r="10" fill="#38bdf8"/>
+    <path d="M750 92V118" stroke="#334155" stroke-dasharray="3 4"/>
+    <rect class="card hl" x="615" y="118" width="270" height="200" rx="16"/>
+    <text class="co" x="750" y="158">Duochat</text>
+    <text class="role" x="750" y="182">FOUNDING ENGINEER</text>
+    <text class="d" x="750" y="218">100+ businesses, multi-tenant</text>
+    <text class="d" x="750" y="242">6 core modules + design system</text>
+    <text class="d" x="750" y="266">Turborepo · NestJS · RAG agent</text>
+  </g>
+  <g class="step" style="animation-delay:.85s">
+    <text class="year" x="1050" y="50">ONGOING</text>
+    <circle class="ring" cx="1050" cy="80" r="9" stroke="#a78bfa"/>
+    <circle cx="1050" cy="80" r="9" fill="#a78bfa"/>
+    <path d="M1050 92V118" stroke="#334155" stroke-dasharray="3 4"/>
+    <rect class="card" x="915" y="118" width="270" height="200" rx="16"/>
+    <text class="co" x="1050" y="158">Clumey</text>
+    <text class="role" x="1050" y="182">BUILDER · FULL STACK</text>
+    <text class="d" x="1050" y="218">AI demos from one recording</text>
+    <text class="d" x="1050" y="242">Chrome extension + NestJS</text>
+    <text class="d" x="1050" y="266">+30% AI caption accuracy</text>
+  </g>
+</svg>
