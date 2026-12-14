@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30">
+  <defs><linearGradient id="sweep"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset="50%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs>
+  <style>.s{animation:move 4s ease-in-out infinite}@keyframes move{from{transform:translateX(-300px)}to{transform:translateX(1200px)}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
+  <rect x="0" y="14" width="1200" height="2" fill="#1e293b"/>
+  <rect class="s" x="0" y="13" width="300" height="4" rx="2" fill="url(#sweep)"/>
+  <rect x="593" y="8" width="14" height="14" transform="rotate(45 600 15)" fill="#0b1120" stroke="#38bdf8" stroke-width="2"/>
+</svg>
