@@ -63,7 +63,7 @@ const ansh = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="./assets/duochat-mark.svg" width="24" height="24" align="middle" alt="" /> Duochat</h3>
+      <h3><sup><img src="./assets/duochat-mark.svg" width="24" height="24" align="middle" alt="" /></sup> Duochat</h3>
       <sub><b>FOUNDING FULL STACK ENGINEER · JAN 2025 – PRESENT</b></sub>
       <p>Multi-tenant omnichannel messaging SaaS serving <b>100+ business customers</b>, built from an empty repository.</p>
       <ul>
@@ -78,7 +78,7 @@ const ansh = {
       <a href="https://duochat.in"><img src="https://img.shields.io/badge/Visit_Duochat-%E2%86%92-38BDF8?style=flat-square&labelColor=0B1120" alt="Visit Duochat" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/clumey-mark.svg" width="24" height="24" align="middle" alt="" /> Clumey</h3>
+      <h3><sup><img src="./assets/clumey-mark.svg" width="24" height="24" align="middle" alt="" /></sup> Clumey</h3>
       <sub><b>FULL STACK · AI PRODUCT</b></sub>
       <p>A <b>Chrome extension and web app</b> that turns one screen recording into a narrated, interactive product walkthrough.</p>
       <ul>
@@ -95,7 +95,7 @@ const ansh = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://framerusercontent.com/images/MK9cTXudy647WDix02VHstOgNQc.png" width="24" height="24" align="middle" alt="" /> ZORI</h3>
+      <h3><sup><img src="https://framerusercontent.com/images/MK9cTXudy647WDix02VHstOgNQc.png" width="24" height="24" align="middle" alt="" /></sup> ZORI</h3>
       <sub><b>FRONTEND DEVELOPER · JAN – DEC 2024</b></sub>
       <p>Procurement SaaS used by <b>250+ enterprise customers</b>.</p>
       <ul>
@@ -109,7 +109,7 @@ const ansh = {
       <a href="https://zori.io"><img src="https://img.shields.io/badge/Visit_ZORI-%E2%86%92-38BDF8?style=flat-square&labelColor=0B1120" alt="Visit ZORI" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="./assets/focusreactive-mark.svg" width="24" height="24" align="middle" alt="" /> FocusReactive</h3>
+      <h3><sup><img src="./assets/focusreactive-mark.svg" width="24" height="24" align="middle" alt="" /></sup> FocusReactive</h3>
       <sub><b>ASSOCIATE SOFTWARE ENGINEER · JUN 2022 – DEC 2023</b></sub>
       <p>Websites and web apps for clients across the <b>UK, Europe and beyond</b>.</p>
       <ul>
